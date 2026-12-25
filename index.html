@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Training Studio - professional fitness and training classes.">
+  <title>Training Studio | Get Fit, Stay Strong</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Training Studio home">TRAINING<span> STUDIO</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a class="nav-link active" href="#home">HOME</a></li>
+          <li><a class="nav-link" href="#about">ABOUT</a></li>
+          <li><a class="nav-link" href="#classes">CLASSES</a></li>
+          <li><a class="nav-link" href="#schedule">SCHEDULES</a></li>
+          <li><a class="nav-link" href="#contact">CONTACT</a></li>
+          <li><a class="nav-cta" href="#contact">SIGN UP</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Welcome to Training Studio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">WORK HARDER, GET STRONGER</p>
+        <h1>EASY WITH OUR <span>GYM</span></h1>
+        <a class="button button-primary" href="#about">BECOME A MEMBER</a>
+      </div>
+      <a class="scroll-down" href="#about" aria-label="Scroll to about section"><span></span></a>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>CHOOSE <span>PROGRAM</span></h2>
+          <div class="heading-mark">✦</div>
+          <p>Training Studio is a fitness destination for everyone. Build strength, improve your health and reach your goals with our expert trainers.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <div class="program-icon icon-dumbbell">✦</div>
+            <div><h3>Basic Fitness</h3><p>Build a strong foundation with effective workouts designed for every fitness level.</p><a href="#classes">DISCOVER MORE <span>→</span></a></div>
+          </article>
+          <article class="program-card">
+            <div class="program-icon icon-weight">✦</div>
+            <div><h3>Advanced Muscle Course</h3><p>Take your training further with focused strength and muscle-building sessions.</p><a href="#classes">DISCOVER MORE <span>→</span></a></div>
+          </article>
+          <article class="program-card">
+            <div class="program-icon icon-yoga">✦</div>
+            <div><h3>New Gym Training</h3><p>Learn the right techniques and train confidently with professional guidance.</p><a href="#classes">DISCOVER MORE <span>→</span></a></div>
+          </article>
+          <article class="program-card">
+            <div class="program-icon icon-run">✦</div>
+            <div><h3>Yoga Training</h3><p>Improve balance, flexibility and focus through guided yoga sessions.</p><a href="#classes">DISCOVER MORE <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="cta-shade"></div>
+      <div class="container cta-content">
+        <h2>DON'T <span>THINK</span>, BEGIN TODAY!</h2>
+        <p>Every great journey starts with one step. Join our community and make your health a priority.</p>
+        <a class="button button-primary" href="#contact">BECOME A MEMBER</a>
+      </div>
+    </section>
+
+    <section class="section classes-section" id="classes">
+      <div class="container">
+        <div class="section-heading">
+          <h2>OUR <span>CLASSES</span></h2>
+          <div class="heading-mark">✦</div>
+          <p>Choose the class that matches your goals and let our experienced team help you get there.</p>
+        </div>
+        <div class="classes-layout">
+          <div class="class-tabs" role="list" aria-label="Available classes">
+            <a class="class-tab selected" href="#class-detail"><span class="tab-icon">♟</span> First Training Class</a>
+            <a class="class-tab" href="#class-detail"><span class="tab-icon">✦</span> Second Training Class</a>
+            <a class="class-tab" href="#class-detail"><span class="tab-icon">◎</span> Third Training Class</a>
+            <a class="class-tab" href="#class-detail"><span class="tab-icon">◇</span> Fourth Training Class</a>
+            <a class="button button-primary tab-button" href="#schedule">VIEW ALL SCHEDULES</a>
+          </div>
+          <article class="class-detail" id="class-detail">
+            <div class="class-photo photo-one" role="img" aria-label="Athlete training with weights"></div>
+            <h3>First Training Class</h3>
+            <p>Improve your strength, stamina and confidence with a balanced training program. Our trainers will guide you through each movement and help you build a routine that works for you.</p>
+            <a class="button button-primary" href="#contact">VIEW SCHEDULE</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule-section section" id="schedule">
+      <div class="container">
+        <div class="section-heading heading-light">
+          <h2>CLASSES <span>SCHEDULE</span></h2>
+          <div class="heading-mark">✦</div>
+          <p>Find a time that fits your routine. Train consistently and make every session count.</p>
+        </div>
+        <div class="schedule-filters" aria-label="Schedule days">
+          <span class="current">Monday</span><i>/</i><span>Tuesday</span><i>/</i><span>Wednesday</span><i>/</i><span>Thursday</span><i>/</i><span>Friday</span>
+        </div>
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <tbody>
+              <tr><th>Fitness Class</th><td>10:00AM - 11:30AM</td><td></td><td>10:00AM - 11:30AM</td><td></td></tr>
+              <tr><th>Muscle Training</th><td></td><td>2:00PM - 3:30PM</td><td></td><td>2:00PM - 3:30PM</td></tr>
+              <tr><th>Body Building</th><td>2:00PM - 3:30PM</td><td></td><td>2:00PM - 3:30PM</td><td></td></tr>
+              <tr><th>Yoga Training</th><td></td><td>10:00AM - 11:30AM</td><td></td><td>10:00AM - 11:30AM</td></tr>
+              <tr><th>Advanced Training</th><td>4:00PM - 5:30PM</td><td></td><td>4:00PM - 5:30PM</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trainers-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>EXPERT <span>TRAINERS</span></h2>
+          <div class="heading-mark">✦</div>
+          <p>Meet the people who will motivate you, challenge you and support your fitness journey.</p>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer-card">
+            <div class="trainer-photo trainer-one" role="img" aria-label="Fitness trainer"></div>
+            <div class="trainer-info"><span>Strength Trainer</span><h3>Bret D. Bowers</h3><p>Focused on helping members build strength, confidence and lasting habits.</p><div class="social-links"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Twitter">t</a><a href="#contact" aria-label="LinkedIn">in</a></div></div>
+          </article>
+          <article class="trainer-card">
+            <div class="trainer-photo trainer-two" role="img" aria-label="Fitness trainer"></div>
+            <div class="trainer-info"><span>Muscle Trainer</span><h3>Paul D. Newman</h3><p>Bringing energy and experience to every workout and training session.</p><div class="social-links"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Twitter">t</a><a href="#contact" aria-label="LinkedIn">in</a></div></div>
+          </article>
+          <article class="trainer-card">
+            <div class="trainer-photo trainer-three" role="img" aria-label="Fitness trainer"></div>
+            <div class="trainer-info"><span>Power Trainer</span><h3>Jessica A. Hope</h3><p>Helping you move better, train smarter and reach your personal best.</p><div class="social-links"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="Twitter">t</a><a href="#contact" aria-label="LinkedIn">in</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-image" role="img" aria-label="Gym training area"></div>
+      <div class="contact-panel">
+        <div class="contact-inner">
+          <div class="section-heading heading-light contact-heading">
+            <h2>CONTACT <span>US</span></h2><div class="heading-mark">✦</div>
+            <p>Have a question or ready to get started? Send us a message.</p>
+          </div>
+          <form class="contact-form" action="#" method="post">
+            <div class="form-row"><label class="visually-hidden" for="name">Your name</label><input id="name" name="name" type="text" placeholder="Your Name*" required><label class="visually-hidden" for="email">Your email</label><input id="email" name="email" type="email" placeholder="Your Email*" required></div>
+            <label class="visually-hidden" for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="Subject">
+            <label class="visually-hidden" for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
+            <button class="button button-primary" type="submit">SEND MESSAGE</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>Copyright © 2026 Training Studio. Design inspired by TemplateMo.</p></div></footer>
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+const primaryNavigation = document.querySelector(".primary-nav");
+
+menuToggle.addEventListener("click", () => {
+  const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+  menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+  menuToggle.setAttribute("aria-label", isExpanded ? "Open navigation" : "Close navigation");
+  primaryNavigation.classList.toggle("is-open", !isExpanded);
+});
+
+// Close the mobile menu after choosing a navigation link.
+primaryNavigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+    primaryNavigation.classList.remove("is-open");
+  });
+});
+  </script>
+</body>
+</html>
